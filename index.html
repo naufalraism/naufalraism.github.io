@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naufal Rais Majid</title>
+<link rel="canonical" href="https://naufal.runs-on.dev/">
+<meta property="og:url" content="https://naufal.runs-on.dev/">
+<meta name="description" content="Back-end developer building APIs in Go and TypeScript. Former Telkom Indonesia back-end intern, BINUS Computer Science graduate, and English-to-Indonesian game translator.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Naufal Rais Majid · Back-end Developer">
+<meta property="og:description" content="APIs in Go and TypeScript. Ex-Telkom Indonesia intern, BINUS Computer Science, EN→ID game translator.">
+<meta property="og:image" content="https://naufal.runs-on.dev/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Naufal Rais Majid · Back-end Developer">
+<meta name="twitter:description" content="APIs in Go and TypeScript. Ex-Telkom Indonesia intern, BINUS Computer Science, EN→ID game translator.">
+<meta name="twitter:image" content="https://naufal.runs-on.dev/thumb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a product launch page: calm, confident, lots of air (the person asked for an Apple-like look)
+   IDEA his work presented like a product lineup: hero, highlights, tiles, tech specs
+   PICTURE a black hero tile with his stack in large gradient type, then bento tiles of real figures
+   COLOUR white and #f5f5f7 bands, ink #1d1d1f, link blue #0066cc, black tiles with a blue-violet-pink gradient
+   TYPE Inter 600-700 with tight tracking as the system-font look, Inter 400 for text
+   LAYOUT centred headlines over full-width tiles on laptop; tiles stack in one column on phone */
+:root{color-scheme:light;--bg:#fff;--gray:#f5f5f7;--ink:#1d1d1f;--soft:#6e6e73;--blue:#0066cc;--line:#d2d2d7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #0071e3;outline-offset:3px;border-radius:6px}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.035em;line-height:1.05}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(4vw,16px)}
+.c{text-align:center}
+nav{position:sticky;top:0;z-index:9;background:rgba(251,251,253,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+nav .wrap{display:flex;align-items:center;gap:6px 26px;flex-wrap:wrap;min-height:48px}
+nav .me{font-weight:600;color:var(--ink);font-size:17px}
+nav .links{display:flex;flex-wrap:wrap;gap:0 22px;margin-left:auto}
+nav .links a{color:#424245;font-size:13px;padding:14px 0}
+nav .links a:hover{color:var(--ink);text-decoration:none}
+section{padding:clamp(56px,9vw,110px) 0}
+.gray{background:var(--gray)}
+.dark{background:#000;color:#f5f5f7}
+.hero h1{font-size:clamp(48px,8vw,96px)}
+.hero .sub{font-size:clamp(24px,3.2vw,36px);font-weight:600;letter-spacing:-.025em;margin-top:10px;background:linear-gradient(90deg,#0a84ff,#7d5cff 45%,#ff5f8f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(18px,1.9vw,21px);color:var(--soft);max-width:36em;margin:18px auto 0}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 28px;margin-top:28px}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:980px;background:#0071e3;color:#fff;font-weight:500}
+.pill:hover{background:#0077ed;text-decoration:none}
+.more{font-size:17px}
+.more::after{content:" ›"}
+.show{margin-top:clamp(36px,5vw,56px);background:#000;border-radius:28px;color:#f5f5f7;padding:clamp(36px,6vw,72px) clamp(20px,4vw,56px);text-align:center;overflow:hidden;position:relative}
+.show::before{content:"";position:absolute;left:50%;top:100%;width:900px;height:500px;transform:translate(-50%,-55%);background:radial-gradient(closest-side,rgba(125,92,255,.45),transparent);pointer-events:none}
+.stack{position:relative;font-size:clamp(44px,9vw,112px);font-weight:700;letter-spacing:-.045em;line-height:1;background:linear-gradient(180deg,#fff 30%,#8e8e93);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stack span{display:block}
+.show .cap{position:relative;color:#a1a1a6;font-size:17px;margin-top:24px}
+.h2{font-size:clamp(36px,5.4vw,56px)}
+.h2+p{font-size:clamp(18px,1.9vw,21px);color:var(--soft);max-width:34em;margin:14px auto 0}
+.dark .h2+p{color:#a1a1a6}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:44px}
+.t{background:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:220px}
+.t.w2{grid-column:span 2}.t.w3{grid-column:span 3}.t.w4{grid-column:span 4}
+.t small{font-size:15px;color:var(--soft);font-weight:500}
+.t b{display:block;font-size:clamp(44px,5.4vw,64px);font-weight:700;letter-spacing:-.045em;line-height:1;margin:10px 0 8px}
+.t p{color:var(--soft);font-size:15px}
+.t.k{background:#000;color:#f5f5f7}.t.k p,.t.k small{color:#a1a1a6}
+b.g,.big.g{display:inline-block}
+.g{background:linear-gradient(90deg,#0a84ff,#7d5cff 50%,#ff5f8f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:44px}
+.tile{border-radius:28px;padding:clamp(32px,4.5vw,52px) clamp(24px,3.5vw,44px);text-align:center;display:flex;flex-direction:column;align-items:center;background:var(--gray)}
+.tile.k{background:#000;color:#f5f5f7}
+.tile.full{grid-column:1/-1}
+.tile .kind{font-size:15px;font-weight:600;color:#bf4800}
+.tile.k .kind{color:#ff9f0a}
+.tile h3{font-size:clamp(32px,4vw,44px);margin-top:6px}
+.tile .one{font-size:19px;margin-top:10px;max-width:30em}
+.tile.k .one{color:#d2d2d7}
+.tile ul{list-style:none;padding:0;margin:22px 0 0;font-size:15px;color:var(--soft);max-width:34em}
+.tile.k ul{color:#a1a1a6}
+.tile li{padding:8px 0;border-top:1px solid var(--line)}
+.tile.k li{border-color:#333336}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.chips span{font-size:13px;font-weight:500;padding:5px 12px;border-radius:980px;background:#fff;color:var(--ink)}
+.tile.k .chips span{background:#1d1d1f;color:#f5f5f7}
+.links2{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;margin-top:20px}
+.tile.k a{color:#2997ff}
+.spec{margin-top:44px;border-top:1px solid var(--line)}
+.sr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);gap:8px 40px;padding:30px 0;border-bottom:1px solid var(--line)}
+.sr h3{font-size:24px;letter-spacing:-.025em}
+.sr .when{color:var(--soft);font-size:15px;margin-top:6px}
+.sr ul{margin:0;padding-left:18px}
+.sr li{margin:0 0 8px}
+.sr li::marker{color:var(--soft)}
+.big{font-size:clamp(96px,18vw,220px);font-weight:700;letter-spacing:-.06em;line-height:.9;margin-top:30px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.row3 div{background:#1d1d1f;border-radius:22px;padding:24px}
+.row3 b{display:block;font-size:28px;letter-spacing:-.03em}
+.row3 p{color:#a1a1a6;font-size:15px;margin-top:4px}
+.dark a{color:#2997ff}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;margin-top:44px}
+.skills h3{font-size:19px;letter-spacing:-.02em;margin-bottom:8px}
+.skills p{color:var(--soft);font-size:15px}
+.certs{margin-top:44px;border-top:1px solid var(--line)}
+.certs a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:18px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.certs a span:first-child::after{content:" ›";color:var(--blue)}
+.certs a span:last-child{color:var(--soft);font-size:15px}
+footer{background:var(--gray);font-size:13px;color:var(--soft);padding:22px 0 30px}
+footer .wrap>div{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
+footer a{color:#424245}
+@media(max-width:820px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t.w2,.t.w3,.t.w4{grid-column:span 1}.t.wide{grid-column:1/-1}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.tiles,.row3,.skills{grid-template-columns:minmax(0,1fr)}.bento{grid-template-columns:minmax(0,1fr)}.t{min-height:0}.sr{grid-template-columns:minmax(0,1fr)}nav .links{margin-left:0;gap:0 16px}nav .links a{padding:8px 0 12px}}
+@media(prefers-reduced-motion:no-preference){.show .stack span{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.show .stack span:nth-child(2){animation-delay:.12s}.show .stack span:nth-child(3){animation-delay:.24s}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="me" href="#top">Naufal</a><div class="links"><a href="#highlights">Highlights</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#translation">Translation</a><a href="#contact">Contact</a></div></div></nav>
+
+<section class="hero c" id="top"><div class="wrap">
+<h1>Naufal Rais Majid</h1>
+<div class="sub">Back-end developer.</div>
+<p class="lead">I build APIs in Go and TypeScript, tested and shipped with CI and Docker. Former back-end intern at Telkom Indonesia and Computer Science graduate from BINUS.</p>
+<div class="ctas"><a class="pill" href="#projects">See projects</a><a class="more" href="#contact">Get in touch</a></div>
+<div class="show"><div class="stack"><span>Go.</span><span>TypeScript.</span><span>Node.js.</span></div><p class="cap">With PostgreSQL, MongoDB, Docker and GitHub Actions.</p></div>
+</div></section>
+
+<section class="gray" id="highlights"><div class="wrap">
+<h2 class="h2 c">Highlights.</h2>
+<div class="bento">
+<div class="t w3 k"><small>Telkom Indonesia</small><div><b class="g">1 year</b><p>Back-end internship on the Pijar Sekolah platform, final grade A.</p></div></div>
+<div class="t w3"><small>Automated tests</small><div><b>35</b><p>17 Jest tests in Kosku and 18 tests and benchmarks in Aemeath, all running in CI.</p></div></div>
+<div class="t w2"><small>GPA, BINUS</small><div><b>3.27</b><p>Computer Science, High Merit, 2025.</p></div></div>
+<div class="t w2 k"><small>Videos translated</small><div><b class="g">183</b><p>English to Indonesian, on Into Nocturne.</p></div></div>
+<div class="t w2 wide"><small>Projects</small><div><b>6</b><p>From a Go framework to an earthquake damage thesis.</p></div></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2 class="h2 c">Projects.</h2>
+<p class="c">Real problems, built end to end.</p>
+<div class="tiles">
+<article class="tile k"><span class="kind">In development</span><h3>Kosku</h3><p class="one">A boarding-house management system for a real family business.</p>
+<ul><li>NestJS, TypeORM and PostgreSQL REST API with JWT auth, bcrypt and login rate limiting.</li><li>Monthly invoicing that never bills a tenant twice, enforced by a unique database constraint.</li><li>17 Jest tests, GitHub Actions CI, multi-stage Docker and a React dashboard.</li></ul>
+<div class="chips"><span>NestJS</span><span>TypeScript</span><span>PostgreSQL</span><span>React</span><span>Docker</span></div>
+<div class="links2"><a class="more" href="https://github.com/naufalraism/kosku-api">API on GitHub</a><a class="more" href="https://github.com/naufalraism/kosku-web">Dashboard on GitHub</a></div></article>
+<article class="tile"><span class="kind">In development</span><h3>Aemeath</h3><p class="one">A type-safe Go web framework. Write the handler once, get OpenAPI docs and a typed TypeScript client.</p>
+<ul><li>Inspired by Elysia.js, built around Go types.</li><li>18 tests and benchmarks with GitHub Actions CI.</li><li>Companion command-line tool, aemeath-cli, in progress.</li></ul>
+<div class="chips"><span>Golang</span><span>OpenAPI</span><span>TypeScript</span></div>
+<div class="links2"><a class="more" href="https://github.com/naufalraism/aemeath">Framework on GitHub</a><a class="more" href="https://github.com/naufalraism/aemeath-cli">CLI on GitHub</a></div></article>
+<article class="tile"><span class="kind">Thesis</span><h3>Geo-AI Damage Assessment</h3><p class="one">A Python back-end that classifies building damage after earthquakes.</p>
+<ul><li>Custom fuzzy rules engine over geospatial and environmental variables.</li><li>Spatial data pipelines feeding location-based results.</li></ul>
+<div class="chips"><span>Python</span><span>Fuzzy logic</span><span>GIS</span></div></article>
+<article class="tile k"><span class="kind">Translation tool</span><h3>Wuwa Dialogue Workbench</h3><p class="one">A single-file Python tool for translating game text, safely.</p>
+<ul><li>Search, edit, version history, approval status and export to a game patch file.</li><li>Refuses to export a line that breaks the source's tags or variables.</li><li>Machine drafts are marked and always need human approval.</li></ul>
+<div class="chips"><span>Python</span><span>SQLite</span></div></article>
+<article class="tile"><span class="kind">Team capstone, Telkom</span><h3>Rule Execution Engine</h3><p class="one">A Golang REST API to manage rule sets and evaluate inputs against them.</p>
+<div class="chips"><span>Golang</span><span>MongoDB</span><span>Docker</span></div></article>
+<article class="tile"><span class="kind">University project</span><h3>Electrify</h3><p class="one">A Laravel e-commerce back-end with authentication, catalog and transactions on MySQL.</p>
+<div class="chips"><span>PHP</span><span>Laravel</span><span>MySQL</span></div></article>
+</div>
+</div></section>
+
+<section class="gray" id="experience"><div class="wrap">
+<h2 class="h2 c">Experience.</h2>
+<div class="spec">
+<div class="sr"><div><h3>Telkom Indonesia</h3><p class="when">Application Developer Intern (Back End)<br>Jakarta · Mar 2023 – Mar 2024</p></div>
+<ul><li>Completed a 1-year internship program (final grade: A), including the Teaching Factory backend class: Node.js, microservices, asynchronous programming, test-driven development, Docker, MongoDB and MariaDB.</li><li>Built and maintained Node.js and MongoDB microservices for the Pijar Sekolah education platform: subject data APIs, bulk delete and reset of teacher data, and a student login module.</li><li>Wrote unit tests, tested APIs with Postman and opened merge requests for peer review in a Scrum team.</li><li>Built a rule-based execution engine API in Golang as a team capstone.</li></ul></div>
+<div class="sr"><div><h3>By D'River Kost-Vacation</h3><p class="when">Guest Relations &amp; Operations Support<br>Bogor · Jun 2024 – now</p></div>
+<ul><li>Manage tenant relations, room inspections and facility upkeep for a residential property.</li><li>Secured 11 tenants in one year; monthly billing and bookkeeping with 100% accuracy.</li><li>Building Kosku to run this work in software.</li></ul></div>
+<div class="sr"><div><h3>Bina Nusantara University</h3><p class="when">Bachelor of Computer Science<br>Jakarta · 2020 – Oct 2025</p></div>
+<ul><li>GPA 3.27 / 4.00, High Merit.</li><li>Thesis: Geo-AI Building Damage Assessment Dashboard.</li></ul></div>
+</div>
+</div></section>
+
+<section class="dark c" id="translation"><div class="wrap">
+<h2 class="h2">Into Nocturne.</h2>
+<p>My YouTube channel bringing Wuthering Waves to Indonesian players, one line at a time.</p>
+<div class="big g">183</div>
+<p style="color:#a1a1a6;margin-top:10px">videos published since May 2025</p>
+<div class="row3">
+<div><b>21,000+</b><p>views as of November 2026</p></div>
+<div><b>In-game text</b><p>Dialogue and quest text, tested in the running game through a mod.</p></div>
+<div><b>Lyrics and comics</b><p>Songs, plus fan comics with the artists credited.</p></div>
+</div>
+<div class="ctas"><a class="more" href="https://www.youtube.com/@IntoNocturne">Watch on YouTube</a></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2 class="h2 c">Tech specs.</h2>
+<div class="skills">
+<div><h3>Languages and frameworks</h3><p>Golang, TypeScript, JavaScript, Node.js (NestJS), React, Python, PHP (Laravel)</p></div>
+<div><h3>Data</h3><p>PostgreSQL, MySQL, MariaDB, MongoDB, SQLite, SQL</p></div>
+<div><h3>Practice</h3><p>REST APIs, OpenAPI, microservices, Jest, Git, GitHub Actions, Docker, Postman, Scrum</p></div>
+<div><h3>Spoken languages</h3><p>Indonesian, native. English, professional working proficiency (BINUS EPT 493).</p></div>
+<div><h3>Translation</h3><p>English to Indonesian, subtitling, in-game text with tags and variables kept intact.</p></div>
+<div><h3>Based in</h3><p>Bogor, West Java. Open to Jakarta onsite or remote.</p></div>
+</div>
+<div class="certs">
+<a href="https://drive.google.com/file/d/1m83jDJFzxg4LKrKl99Z0Rxbc3VlJVb9N/view"><span>Teaching Factory Specialization Class, Backend Developer</span><span>Telkom Indonesia, 2023</span></a>
+<a href="https://drive.google.com/drive/folders/1mKvh5nVqRKCuRU_AW_tiCdvY9rvusmHQ"><span>Data Classification and Summarization Using IBM Granite</span><span>IBM</span></a>
+<a href="https://drive.google.com/file/d/1fvdcG17OwaFEXezuahf7V7xdgsH-1Ddw/view?usp=sharing"><span>English Proficiency Test (EPT)</span><span>BINUS Center, 2023</span></a>
+</div>
+</div></section>
+
+<section class="gray c" id="contact"><div class="wrap">
+<h2 class="h2">Let's work together.</h2>
+<p>Open to back-end and software engineering internships and entry-level roles.</p>
+<div class="ctas"><a class="pill" href="mailto:naufalraismajid@gmail.com">naufalraismajid@gmail.com</a></div>
+<div class="ctas" style="margin-top:18px"><a class="more" href="https://www.linkedin.com/in/naufal-rais-majid">LinkedIn</a><a class="more" href="https://github.com/naufalraism">GitHub</a><a class="more" href="https://www.youtube.com/@IntoNocturne">YouTube</a></div>
+</div></section>
+
+<footer><div class="wrap"><div><span>© 2026 Naufal Rais Majid. Bogor, Indonesia.</span><span>naufalraismajid@gmail.com</span></div></div></footer>
+</body>
+</html>
